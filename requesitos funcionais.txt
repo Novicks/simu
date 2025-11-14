@@ -1,0 +1,12 @@
+RF001 - Realizar cadastro de usuario
+rnf001 - A realização do cadastro deve ser intuitiva, e deve ter uma autentificação de email. e confirmação de senha.
+RF002 - Realizar login no site
+rnf002 - Deve verifica, se o usuario se encontra no sistema e autentica sua entrada.
+RF003 - Cria novo registro de um produto
+rnf003 - o usuario deve pode cadastra um novo produto, com base em categoria, descrião técnica, valor e nome do produto.
+RF004 - Movimentaçao de estoque/entrada e saida
+RF005 - Estoque em realtime.
+rnf004 - Identifica se a quantidade do estoque está baixa e emitir um alerta.
+rnf005 - registro de histórico de movimentações
+
+feito.
